@@ -1,0 +1,6 @@
+@Authlogin_HostAddress = http://localhost:5298
+
+GET {{Authlogin_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
