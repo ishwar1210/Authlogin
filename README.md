@@ -1,5 +1,5 @@
 # Authlogin
-## React + ASP.NET Core (No EF)
+## React + ASP.NET Core (No EF) + MYSql
 
 ## Quick start
 1. Create DB and Tables.
